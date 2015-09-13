@@ -25,3 +25,23 @@ Welcome to the Making-Ur-Code-Citable wiki!
 
 زینودو برای پژوهشگر ها این فرصت را میدهد که ریپو های به اشتراک گذاشته شده خود را امن بسازند و آنها را آپلود کنند
 
+برای وصل شدن به زینودو مراحل ذیل را طی کنید
+
+1. Choose your repository:
+انتخاب ریپوزیتوری
+
+ریپوزیتوری بخش اصلی گیت هب میباشد که مرحله اول برای ساختن دی او آی انتخاب کردن ریپوزیتوری است که میخواهید به زینودو وصل کنید...برای انجام این کار در قسمت پروفایل خود رفته و تب ریپوزیتوری را انتخاب کنید
+
+![chosing of repo](https://drive.google.com/open?id=0Bz6vFX1vBdiUU2t2LXkxNkxxSVU)
+
+2. Login to Zenodo:
+وارد شدن به زینودو
+
+در قسمت بالا دکمه ای ساین ان را کلیک کنید
+
+![login to zenodo](https://drive.google.com/open?id=0Bz6vFX1vBdiUd1p3UU9wOTUzUU0)
+
+سپس گزینه آودورایز اپلیکیشن را کلیک کنید
+
+![authorize app](https://drive.google.com/open?id=0Bz6vFX1vBdiULUtKVFQxSTRDWWM)
+
